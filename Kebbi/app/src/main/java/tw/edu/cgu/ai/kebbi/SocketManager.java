@@ -115,6 +115,9 @@ public class SocketManager {
                                     mRobotAPI.startTTS(command.getSpeakSentence());
 //                                        mRobotAPI.showFace();
                                 }
+                                if (command.hasStoptts() && command.getStoptts()) {
+                                    mRobotAPI.stopTTS();   // We still need to verify this method exists
+                                }
 
                                 if (command.hasFace()) {
                                     Log.d("Debug", "Receive a face command");

@@ -373,10 +373,15 @@ class CameraService : LifecycleService() {
                 Log.d("SpeechState", "listenType: $listenType speechState: $speechState")
             }
 
-            override fun onSpeakState(
-                speakType: VoiceEventListener.SpeakType?, speakState: VoiceEventListener.SpeakState?
-            ) {
-                Log.d("SpeakState", "speakType: $speakType speakState: $speakState")
+           override fun onSpeakState(
+               speakType: VoiceEventListener.SpeakType?,
+               speakState: VoiceEventListener.SpeakState?
+           ) {
+                Log.d("SpeakState", "speakType=$speakType speakState=$speakState")
+
+                if (speakState != null) {
+                    NotifyServer("SpeakState:" + speakState.name)
+                }
             }
 
             override fun onGrammarState(b: Boolean, s: String?) {}

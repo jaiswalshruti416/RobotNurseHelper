@@ -38,6 +38,7 @@ message RobotCommand {
   optional bool killapp = 12;
   optional string sface = 13;
   optional string smotion = 14;
+  optional bool stoptts = 15;
 }
 
 //The message that the robot sends to the server

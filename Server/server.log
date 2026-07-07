@@ -1,0 +1,144 @@
+The machine is AGXOrin
+./run_server_side_program.sh: line 49: pactl: command not found
+./run_server_side_program.sh: line 53: pactl: command not found
+Error: HDMI Sink not found after profile switch.
+Starting RobotNurseHelper with Setting file: json/AGXOrin2.json
+tee: log/2026-07-06_17-05-19.log: No such file or directory
+Gtk-Message: 17:05:19.624: Failed to load module "gail"
+Gtk-Message: 17:05:19.624: Failed to load module "atk-bridge"
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.630: Unable to locate theme engine in module_path: "adwaita",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.630: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.632: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.632: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.632: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.632: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.632: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.633: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.634: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.634: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.634: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.634: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.634: Unable to locate theme engine in module_path: "pixmap",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.634: Unable to locate theme engine in module_path: "adwaita",
+
+(RobotNurseHelper:35775): Gtk-WARNING **: 17:05:19.637: GTK+ module /snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0/modules/libcanberra-gtk-module.so cannot be loaded.
+GTK+ 2.x symbols detected. Using GTK+ 2.x and GTK+ 3 in the same process is not supported.
+Gtk-Message: 17:05:19.637: Failed to load module "canberra-gtk-module"
+
+(RobotNurseHelper:35775): GLib-GObject-CRITICAL **: 17:05:19.640: g_object_get_is_valid_property: object class 'GtkSettings' has no property named 'gtk-application-prefer-dark-theme'
+
+(RobotNurseHelper:35775): GLib-GObject-CRITICAL **: 17:05:19.641: g_object_get_is_valid_property: object class 'GtkSettings' has no property named 'gtk-application-prefer-dark-theme'
+Setting file is: "json/AGXOrin2.json"
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20260706 17:05:19.990680 35775 libmp_impl_gpu.cpp:33] Successfully initialized LibMP graph
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1783328720.057761   35775 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1783328720.083254   35806 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 535.309.01), renderer: Quadro P4000/PCIe/SSE2
+I20260706 17:05:20.083842 35775 libmp_impl_gpu.cpp:64] Started calculator graph
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+I20260706 17:05:20.088616 35775 libmp_impl_gpu.cpp:33] Successfully initialized LibMP graph
+I0000 00:00:1783328720.088742   35775 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+W0000 00:00:1783328720.097659   35799 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1783328720.121554   35798 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+I0000 00:00:1783328720.130329   35815 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 535.309.01), renderer: Quadro P4000/PCIe/SSE2
+I20260706 17:05:20.130901 35775 libmp_impl_gpu.cpp:64] Started calculator graph
+I20260706 17:05:20.140450 35775 libmp_impl_gpu.cpp:33] Successfully initialized LibMP graph
+I0000 00:00:1783328720.140598   35775 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1783328720.162801   35824 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 535.309.01), renderer: Quadro P4000/PCIe/SSE2
+I20260706 17:05:20.163372 35775 libmp_impl_gpu.cpp:64] Started calculator graph
+[INFO] Using CUDA provider
+InspireFace SDK [Community Edition] v1.2.3 (Built: Jul  3 2026 16:07:42) [Linux/x86_64/GCC 13.3.0] Backend: MNN(CPU-Only) InspireCV[CPU]
+== Load Pikachu-t4.0, Version: 4.0, Release: 2025-06-08 ==
+Successfully loaded similarity converter config: 
+ 	 threshold: 0.480000 
+ 	 middle_score: 0.600000 
+ 	 steepness: 8.000000 
+ 	 output_min: 0.010000 
+ 	 output_max: 1.000000
+Successfully loaded resources
+Init ByteTrack!
+W0000 00:00:1783328720.165644   35810 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1783328720.202474   35807 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+The device support i8sdot:0, support fp16:0, support i8mm: 0
+Session Success
+W0000 00:00:1783328720.265451   35821 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+Listening port 8898
+devAudio.description()Built-in Audio Analog Stereo
+W0000 00:00:1783328720.310586   35821 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[4:31:45.168169272] [35775] [1;33m WARN [1;37mIPAManager [1;34mipa_manager.cpp:154 [0mNo IPA found in '/usr/lib/x86_64-linux-gnu/libcamera'
+[4:31:45.168230647] [35775] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:284 [0mlibcamera v0.2.0
+setLanguage msetting.Language: English
+whisper_init_from_file_with_params_no_state: loading model from '/home/shruti/RobotNurseHelper_build/whisper.cpp/models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 0
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+[System] New conversation session ID: patient-1783328720746607768
+ggml_cuda_init: GGML_CUDA_FORCE_MMQ:    no
+ggml_cuda_init: GGML_CUDA_FORCE_CUBLAS: no
+ggml_cuda_init: found 1 CUDA devices:
+bHideCursor: 0
+  Device 0: Quadro P4000, compute capability 6.1, VMM: yes
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.67 MB
+whisper_init_state: compute buffer (encode) =  212.29 MB
+whisper_init_state: compute buffer (cross)  =    9.25 MB
+whisper_init_state: compute buffer (decode) =  100.03 MB
+Enter state 0
+New connection 8895 from: "::ffff:192.168.50.125"
+newConnction() 8896
+newConnction() 8897
+New connection 8898 from: "::ffff:192.168.50.125"
