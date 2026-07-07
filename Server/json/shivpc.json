@@ -1,5 +1,5 @@
 {
-    "StateControlFile": "json/Cataractproject.json",
+    "StateControlFile": "json/Cataractproject_English.json",
     "bServerPlaysRobotReceivedAudio": false,
     "bVideoWindowFullScreen": false,
     "bShowPreviewWindow": false,
@@ -16,9 +16,9 @@
     "WhisperModel": "$HOME/RobotNurseHelper_build/whisper.cpp/models/ggml-large-v3-turbo.bin",
     "ImageSaveDirectory": "$HOME/Downloads/raw_images",
     "LanguageModel": "gemma3:1b",
-    "Language": "Chinese",
-    "AnythingLLM_API_key": "26MWBVW-AZFMAJK-J2W53YM-P5EV55Y",
-    "AnythingLLM_workspace_slug": "cataract",
+    "Language": "English",
+    "AnythingLLM_API_key": "1A4MPKM-ASBMV6A-MYHCJFM-1M6YB1B",
+    "AnythingLLM_workspace_slug": "my-workspace",
     "Machine": "PC",
     "bHideCursor": true
 }

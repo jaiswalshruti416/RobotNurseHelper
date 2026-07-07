@@ -453,4 +453,3 @@ void MainWindow::rotateAndTakePhoto(int targetAngle, const QString& prefix)
 
     current_body_angle = targetAngle;
 }
-

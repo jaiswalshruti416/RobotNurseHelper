@@ -16,9 +16,9 @@
     "WhisperModel": "$HOME/RobotNurseHelper_build/whisper.cpp/models/ggml-large-v3-turbo.bin",
     "ImageSaveDirectory": "$HOME/Downloads/raw_images",
     "LanguageModel": "gemma3:1b",           //The setting does not work. Now the model is controlled by the AnythingLLM workspace. The setting is reserved for future use.
-    "Language": "Chinese",
-    "AnythingLLM_API_key": "26MWBVW-AZFMAJK-J2W53YM-P5EV55Y",
-    "AnythingLLM_workspace_slug": "my-workspace",
+    "Language": "English",
+    "AnythingLLM_API_key": "21A4MPKM-ASBMV6A-MYHCJFM-1M6YB1B",
+    "AnythingLLM_workspace_slug": "Cataract",
     "Machine": "PC",                      //AGXOrin, PC
     "bHideCursor": true
 }
