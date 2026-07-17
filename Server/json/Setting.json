@@ -17,7 +17,7 @@
     "ImageSaveDirectory": "$HOME/Downloads/raw_images",
     "LanguageModel": "gemma3:1b",           //The setting does not work. Now the model is controlled by the AnythingLLM workspace. The setting is reserved for future use.
     "Language": "English",
-    "AnythingLLM_API_key": "21A4MPKM-ASBMV6A-MYHCJFM-1M6YB1B",
+    "AnythingLLM_API_key": "AE12QB0-0JF400W-P8C8A13-QY5SPBB",
     "AnythingLLM_workspace_slug": "Cataract",
     "Machine": "PC",                      //AGXOrin, PC
     "bHideCursor": true

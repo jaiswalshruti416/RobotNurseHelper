@@ -57,6 +57,7 @@ public:
     ~ThreadWhisper();
 
     bool b_WhileLoop = true;
+    bool bStopCommand = false;    // True when user says "stop"
     QBuffer *pOperatorBuffer = NULL;             //This buffer is used by operator.
     bool bOperatorBuffer_open = false;
     std::vector<float> pcmf32;

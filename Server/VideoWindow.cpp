@@ -20,15 +20,32 @@ VideoWindow::VideoWindow(QWidget *parent)
     videoWidget = new QVideoWidget(this);
     audioOutput = new QAudioOutput(this);
     imageLabel = new QLabel(this);
+    textLabel = new QLabel(this);
     stackedWidget = new QStackedWidget(this);
 
     // Configure the image label to scale its contents
     imageLabel->setAlignment(Qt::AlignCenter);
     imageLabel->setScaledContents(true);
 
+    // Configure text label
+    textLabel->setAlignment(Qt::AlignCenter);
+    textLabel->setWordWrap(true);
+
+    QFont font;
+    font.setPointSize(24);
+    font.setBold(true);
+    textLabel->setFont(font);
+
+    textLabel->setStyleSheet(
+        "background-color:white;"
+        "color:black;"
+        "padding:30px;"
+    );
+
     // Add widgets to the stacked layout
     stackedWidget->addWidget(videoWidget);
     stackedWidget->addWidget(imageLabel);
+    stackedWidget->addWidget(textLabel);
 
     setCentralWidget(stackedWidget);
     // Set the player output to the video widget
@@ -86,6 +103,19 @@ void VideoWindow::showImage(const QString &fileName)
     }
     imageLabel->setPixmap(pixmap);
     stackedWidget->setCurrentWidget(imageLabel);
+}
+
+void VideoWindow::showText(const QString &text)
+{
+    // Stop any playing video
+    if (player->playbackState() == QMediaPlayer::PlayingState)
+    {
+        player->stop();
+    }
+
+    textLabel->setText(text);
+
+    stackedWidget->setCurrentWidget(textLabel);
 }
 
 void VideoWindow::onMediaStatusChanged(QMediaPlayer::MediaStatus status)

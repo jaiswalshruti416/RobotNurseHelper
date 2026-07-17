@@ -359,12 +359,39 @@ void MainWindow::timer_event() {
 
   // If the voice recognition result is ready, update the
   // plainTextEdit_received.
+ // WhisperData thisWhisperData = thread_whisper.getLatestResult();
+  //if (thisWhisperData.tSTTComplete != oldWhisperData.tSTTComplete) {
+   // ui->plainTextEdit_received->setPlainText(
+     //   QString::fromStdString(thisWhisperData.sOutput));
+    //oldWhisperData = thisWhisperData;
+  //}
+//new code
   WhisperData thisWhisperData = thread_whisper.getLatestResult();
-  if (thisWhisperData.tSTTComplete != oldWhisperData.tSTTComplete) {
+
+if (thisWhisperData.tSTTComplete != oldWhisperData.tSTTComplete)
+{
     ui->plainTextEdit_received->setPlainText(
         QString::fromStdString(thisWhisperData.sOutput));
+
     oldWhisperData = thisWhisperData;
-  }
+
+    if (thread_whisper.bStopCommand)
+{
+    std::cout << "******** STOP DETECTED ********" << std::endl;
+
+    // Cancel any queued speech/motions so the robot receives only the stop request next.
+    // This reduces the chance that the current TTS finishes the queued sentence.
+    sendMessageManager.ClearQueue();
+
+    RobotCommandProtobuf::RobotCommand stopCmd;
+    stopCmd.set_stoptts(true);
+
+    sendMessageManager.AddMessage(stopCmd);
+    sendMessageManager.Send();
+
+    thread_whisper.bStopCommand = false;
+}
+}
 
   if (thread_LLM.b_new_LLM_response) {
     thread_LLM.b_new_LLM_response = false;
@@ -396,12 +423,34 @@ void MainWindow::onPlayVideoRequested(const QString &videoPath) {
 }
 
 void MainWindow::onPlayImageRequested(const QString &imagePath) {
-  if (pVideoWindow) {
-    pVideoWindow->showImage(imagePath);
-    // Also bring the window to the front
-    pVideoWindow->raise();
-    pVideoWindow->activateWindow();
+  if (!pVideoWindow)
+    return;
+
+  QString text;
+
+  if (imagePath.contains("state 0"))
+  {
+    text =
+        "Welcome!\n\n"
+        "I am Kebbi.\n\n"
+        "Today I will explain cataract surgery.\n\n"
+        "Please listen carefully.";
   }
+  else if (imagePath.contains("state 1"))
+  {
+    text =
+        "What is cataract?\n\n"
+        "A cataract is the clouding of the eye's natural lens.";
+  }
+  else
+  {
+    text = "Robot is speaking...";
+  }
+
+  pVideoWindow->showText(text);
+
+  pVideoWindow->raise();
+  pVideoWindow->activateWindow();
 }
 
 void MainWindow::closeEvent(QCloseEvent *event) {

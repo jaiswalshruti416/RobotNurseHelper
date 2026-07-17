@@ -69,3 +69,15 @@ void SendMessageManager::AddMessage(RobotCommandProtobuf::RobotCommand message)
     //mQueue.push(message);
     mutex_message_buffer.unlock();
 }
+
+void SendMessageManager::ClearQueue()
+{
+    std::lock_guard<std::mutex> lock(mutex_message_buffer);
+
+    while(!mQueue.empty())
+    {
+        mQueue.pop();
+    }
+
+    std::cout << "[SendMessageManager] Speech queue cleared." << std::endl;
+}

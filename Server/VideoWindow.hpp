@@ -17,8 +17,13 @@ class VideoWindow : public QMainWindow
 
 public:
     explicit VideoWindow(QWidget *parent = nullptr);
+
     void playVideo(const QString &fileName);
     void showImage(const QString &fileName);
+
+    // NEW
+    void showText(const QString &text);
+
     ThreadStateControl* pThreadStateControl = nullptr;
 
 public slots:
@@ -30,7 +35,10 @@ protected:
 private:
     QMediaPlayer *player;
     QVideoWidget *videoWidget;
+
     QLabel *imageLabel;
+    QLabel *textLabel;      // NEW
+
     QAudioOutput *audioOutput;
     QStackedWidget *stackedWidget;
 };

@@ -1,4 +1,6 @@
 #include "ThreadWhisper.hpp"
+#include <algorithm>
+#include <cctype>
 
 #include "common.h"     //for vad_simple
 
@@ -174,6 +176,20 @@ void ThreadWhisper::run()
                   const char *text = whisper_full_get_segment_text(ctx, i);
                    strOperatorSentence += text;
                    strTemp += text;
+                }
+                std::string cmd = strOperatorSentence;
+                std::transform(cmd.begin(), cmd.end(), cmd.begin(), ::tolower);
+
+                if (cmd.find("stop") != std::string::npos ||
+                    cmd.find("停止") != std::string::npos ||
+                    cmd.find("停") != std::string::npos)
+                {
+                  bStopCommand = true;
+                  std::cout << "STOP command detected." << std::endl;
+                }
+                else
+                {
+                  bStopCommand = false;
                 }
                
                 //clean the pcmf32 buffer and the pcmf32_old buffer
